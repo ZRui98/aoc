@@ -1,0 +1,3 @@
+(executables
+ (names p1 p2)
+ (libraries aoc))
